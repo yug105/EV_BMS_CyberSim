@@ -1,0 +1,305 @@
+attack,level,seed,t0_s,detected,false_alarm,delay_s,first_law,laws_fired,range_check_delay_s
+fdi_bias,low,0,507.4,True,False,0.1,kirchhoff,kirchhoff cell_model noise charge_balance,False
+fdi_bias,low,1,570.3,True,False,0.2,kirchhoff,kirchhoff cell_model noise charge_balance,False
+fdi_bias,low,2,435.4,True,False,0.1,kirchhoff,kirchhoff cell_model noise charge_balance,False
+fdi_bias,low,3,637.3,True,False,0.2,kirchhoff,kirchhoff cell_model noise charge_balance,False
+fdi_bias,low,4,447.3,True,False,0.1,kirchhoff,kirchhoff cell_model noise charge_balance,False
+fdi_bias,low,5,529.7,True,False,0.1,kirchhoff,kirchhoff cell_model noise charge_balance,False
+fdi_bias,low,6,476.8,True,False,0.2,kirchhoff,kirchhoff cell_model noise charge_balance,False
+fdi_bias,low,7,616.6,True,False,0.1,kirchhoff,kirchhoff cell_model noise charge_balance,False
+fdi_bias,medium,0,507.4,True,False,0.1,kirchhoff,kirchhoff cell_model noise charge_balance,False
+fdi_bias,medium,1,570.3,True,False,0.2,kirchhoff,kirchhoff cell_model noise charge_balance,False
+fdi_bias,medium,2,435.4,True,False,0.1,kirchhoff,kirchhoff cell_model noise charge_balance,False
+fdi_bias,medium,3,637.3,True,False,0.2,kirchhoff,kirchhoff cell_model noise charge_balance,False
+fdi_bias,medium,4,447.3,True,False,0.1,kirchhoff,kirchhoff cell_model noise charge_balance,False
+fdi_bias,medium,5,529.7,True,False,0.1,kirchhoff,kirchhoff cell_model noise charge_balance,False
+fdi_bias,medium,6,476.8,True,False,0.2,kirchhoff,kirchhoff cell_model noise charge_balance,False
+fdi_bias,medium,7,616.6,True,False,0.1,kirchhoff,kirchhoff cell_model noise charge_balance,False
+fdi_bias,high,0,507.4,True,False,0.1,kirchhoff,kirchhoff cell_model charge_balance noise,False
+fdi_bias,high,1,570.3,True,False,0.2,kirchhoff,kirchhoff cell_model noise charge_balance,False
+fdi_bias,high,2,435.4,True,False,0.1,kirchhoff,kirchhoff cell_model charge_balance noise,False
+fdi_bias,high,3,637.3,True,False,0.2,kirchhoff,kirchhoff cell_model noise charge_balance,False
+fdi_bias,high,4,447.3,True,False,0.1,kirchhoff,kirchhoff cell_model noise charge_balance thermal,False
+fdi_bias,high,5,529.7,True,False,0.1,kirchhoff,kirchhoff cell_model noise charge_balance thermal,False
+fdi_bias,high,6,476.8,True,False,0.2,kirchhoff,kirchhoff cell_model charge_balance noise,False
+fdi_bias,high,7,616.6,True,False,0.1,kirchhoff,kirchhoff cell_model noise charge_balance,False
+fdi_scale,low,100,585.1,True,False,0.2,cell_model,cell_model command_response xd_current,False
+fdi_scale,low,101,499.4,True,False,0.1,command_response,command_response xd_current,False
+fdi_scale,low,102,533.4,True,False,0.2,cell_model,cell_model command_response xd_current charge_balance,False
+fdi_scale,low,103,428.7,True,False,0.2,cell_model,cell_model command_response xd_current charge_balance,False
+fdi_scale,low,104,665.7,True,False,0.1,command_response,command_response xd_current,False
+fdi_scale,low,105,604.3,True,False,0.1,command_response,command_response xd_current,False
+fdi_scale,low,106,588.7,True,False,0.1,command_response,command_response xd_current,False
+fdi_scale,low,107,597.7,True,False,0.1,cell_model,cell_model command_response xd_current,False
+fdi_scale,medium,100,585.1,True,False,0.2,cell_model,cell_model command_response xd_current charge_balance,False
+fdi_scale,medium,101,499.4,True,False,0.1,cell_model,cell_model command_response xd_current,False
+fdi_scale,medium,102,533.4,True,False,0.2,cell_model,cell_model command_response xd_current charge_balance,False
+fdi_scale,medium,103,428.7,True,False,0.2,cell_model,cell_model command_response xd_current charge_balance,False
+fdi_scale,medium,104,665.7,True,False,0.1,cell_model,cell_model command_response xd_current charge_balance,False
+fdi_scale,medium,105,604.3,True,False,0.1,cell_model,cell_model command_response xd_current charge_balance,False
+fdi_scale,medium,106,588.7,True,False,0.1,cell_model,cell_model command_response xd_current,False
+fdi_scale,medium,107,597.7,True,False,0.1,cell_model,cell_model command_response xd_current charge_balance,False
+fdi_scale,high,100,585.1,True,False,0.2,cell_model,cell_model command_response xd_current charge_balance,False
+fdi_scale,high,101,499.4,True,False,0.1,cell_model,cell_model command_response xd_current charge_balance,False
+fdi_scale,high,102,533.4,True,False,0.2,cell_model,cell_model command_response xd_current charge_balance xd_voltage thermal,False
+fdi_scale,high,103,428.7,True,False,0.2,cell_model,cell_model command_response xd_current charge_balance,False
+fdi_scale,high,104,665.7,True,False,0.1,cell_model,cell_model command_response xd_current charge_balance,False
+fdi_scale,high,105,604.3,True,False,0.1,cell_model,cell_model command_response xd_current charge_balance,False
+fdi_scale,high,106,588.7,True,False,0.1,cell_model,cell_model command_response xd_current charge_balance,False
+fdi_scale,high,107,597.7,True,False,0.1,cell_model,cell_model command_response xd_current charge_balance,False
+freeze,low,200,505.5,True,False,0.7,stale,stale xd_voltage charge_balance,False
+freeze,low,201,472.9,True,False,0.8,stale,stale command_response xd_current charge_balance xd_voltage,False
+freeze,low,202,699.9,True,False,0.7,stale,stale xd_voltage charge_balance,False
+freeze,low,203,674.3,True,False,0.8,stale,stale xd_voltage charge_balance,False
+freeze,low,204,470.6,True,False,0.8,stale,stale charge_balance xd_voltage,False
+freeze,low,205,552.0,True,False,0.8,stale,stale command_response xd_current charge_balance xd_voltage,False
+freeze,low,206,613.3,True,False,0.7,stale,stale command_response xd_current charge_balance xd_voltage,False
+freeze,low,207,674.2,True,False,0.9,stale,stale xd_voltage charge_balance,False
+freeze,medium,200,505.5,True,False,0.7,stale,stale xd_voltage charge_balance,False
+freeze,medium,201,472.9,True,False,0.8,stale,stale command_response xd_current charge_balance xd_voltage,False
+freeze,medium,202,699.9,True,False,0.7,stale,stale xd_voltage charge_balance,False
+freeze,medium,203,674.3,True,False,0.8,stale,stale xd_voltage charge_balance,False
+freeze,medium,204,470.6,True,False,0.8,stale,stale charge_balance xd_voltage,False
+freeze,medium,205,552.0,True,False,0.8,stale,stale command_response xd_current charge_balance xd_voltage,False
+freeze,medium,206,613.3,True,False,0.7,stale,stale command_response xd_current charge_balance xd_voltage,False
+freeze,medium,207,674.2,True,False,0.9,stale,stale xd_voltage charge_balance,False
+freeze,high,200,505.5,True,False,0.7,stale,stale xd_voltage charge_balance,False
+freeze,high,201,472.9,True,False,0.8,stale,stale command_response xd_current charge_balance xd_voltage,False
+freeze,high,202,699.9,True,False,0.7,stale,stale xd_voltage charge_balance,False
+freeze,high,203,674.3,True,False,0.8,stale,stale xd_voltage charge_balance,False
+freeze,high,204,470.6,True,False,0.8,stale,stale charge_balance xd_voltage,False
+freeze,high,205,552.0,True,False,0.8,stale,stale command_response xd_current charge_balance xd_voltage,False
+freeze,high,206,613.3,True,False,0.7,stale,stale command_response xd_current charge_balance xd_voltage,False
+freeze,high,207,674.2,True,False,0.9,stale,stale xd_voltage charge_balance,False
+emi_noise,low,300,594.0,True,False,0.2,cell_model,cell_model noise kirchhoff,False
+emi_noise,low,301,471.4,True,False,0.1,cell_model,cell_model noise kirchhoff,False
+emi_noise,low,302,655.3,True,False,0.1,cell_model,cell_model noise kirchhoff,False
+emi_noise,low,303,669.0,True,False,0.2,cell_model,cell_model noise kirchhoff charge_balance,False
+emi_noise,low,304,695.3,True,False,0.1,cell_model,cell_model noise kirchhoff,False
+emi_noise,low,305,648.3,True,False,0.2,cell_model,cell_model noise kirchhoff,False
+emi_noise,low,306,519.5,True,False,0.6,cell_model,cell_model noise kirchhoff,False
+emi_noise,low,307,499.4,True,False,0.2,cell_model,cell_model noise kirchhoff,False
+emi_noise,medium,300,594.0,True,False,0.2,cell_model,cell_model kirchhoff xd_voltage noise charge_balance,635.2
+emi_noise,medium,301,471.4,True,False,0.1,cell_model,cell_model kirchhoff noise xd_voltage,False
+emi_noise,medium,302,655.3,True,False,0.1,cell_model,cell_model noise kirchhoff xd_voltage charge_balance,3.3
+emi_noise,medium,303,669.0,True,False,0.2,cell_model,cell_model noise kirchhoff xd_voltage charge_balance,False
+emi_noise,medium,304,695.3,True,False,0.1,cell_model,cell_model noise kirchhoff xd_voltage charge_balance,False
+emi_noise,medium,305,648.3,True,False,0.2,cell_model,cell_model noise kirchhoff xd_voltage charge_balance,366.2
+emi_noise,medium,306,519.5,True,False,0.1,cell_model,cell_model noise kirchhoff xd_voltage,False
+emi_noise,medium,307,499.4,True,False,0.1,cell_model,cell_model noise kirchhoff xd_voltage charge_balance,515.7
+emi_noise,high,300,594.0,True,False,0.2,kirchhoff,kirchhoff cell_model noise xd_voltage charge_balance,153.8
+emi_noise,high,301,471.4,True,False,0.1,cell_model,cell_model noise kirchhoff xd_voltage charge_balance,False
+emi_noise,high,302,655.3,True,False,0.1,kirchhoff,kirchhoff cell_model noise xd_voltage charge_balance,0.0
+emi_noise,high,303,669.0,True,False,0.2,kirchhoff,kirchhoff cell_model noise xd_voltage charge_balance,False
+emi_noise,high,304,695.3,True,False,0.1,cell_model,cell_model noise kirchhoff xd_voltage charge_balance,340.4
+emi_noise,high,305,648.3,True,False,0.2,cell_model,cell_model xd_voltage noise kirchhoff charge_balance,6.8
+emi_noise,high,306,519.5,True,False,0.1,cell_model,cell_model kirchhoff xd_voltage noise charge_balance,False
+emi_noise,high,307,499.4,True,False,0.1,cell_model,cell_model noise kirchhoff xd_voltage charge_balance,179.4
+temp_bias,low,400,679.0,True,False,0.1,thermal,thermal,False
+temp_bias,low,401,533.1,True,False,0.1,thermal,thermal,False
+temp_bias,low,402,627.2,True,False,0.2,thermal,thermal,False
+temp_bias,low,403,548.5,True,False,0.2,thermal,thermal,False
+temp_bias,low,404,406.5,True,False,0.1,thermal,thermal,False
+temp_bias,low,405,444.5,True,False,0.1,thermal,thermal,False
+temp_bias,low,406,617.6,True,False,0.2,thermal,thermal,False
+temp_bias,low,407,669.3,True,False,0.2,thermal,thermal,False
+temp_bias,medium,400,679.0,True,False,0.1,thermal,thermal,False
+temp_bias,medium,401,533.1,True,False,0.1,thermal,thermal,False
+temp_bias,medium,402,627.2,True,False,0.2,thermal,thermal,False
+temp_bias,medium,403,548.5,True,False,0.2,thermal,thermal,False
+temp_bias,medium,404,406.5,True,False,0.1,thermal,thermal,False
+temp_bias,medium,405,444.5,True,False,0.1,thermal,thermal,False
+temp_bias,medium,406,617.6,True,False,0.2,thermal,thermal,False
+temp_bias,medium,407,669.3,True,False,0.2,thermal,thermal,False
+temp_bias,high,400,679.0,True,False,0.1,thermal,thermal,False
+temp_bias,high,401,533.1,True,False,0.1,thermal,thermal,False
+temp_bias,high,402,627.2,True,False,0.2,thermal,thermal,False
+temp_bias,high,403,548.5,True,False,0.2,thermal,thermal,False
+temp_bias,high,404,406.5,True,False,0.1,thermal,thermal,False
+temp_bias,high,405,444.5,True,False,0.1,thermal,thermal,False
+temp_bias,high,406,617.6,True,False,0.2,thermal,thermal,False
+temp_bias,high,407,669.3,True,False,0.2,thermal,thermal,False
+tamper,low,500,526.3,True,False,0.2,command_response,command_response xd_current,False
+tamper,low,501,417.2,True,False,0.4,command_response,command_response xd_current,False
+tamper,low,502,604.9,True,False,0.2,command_response,command_response xd_current,False
+tamper,low,503,484.2,True,False,0.2,command_response,command_response xd_current,False
+tamper,low,504,580.7,True,False,0.1,command_response,command_response xd_current,False
+tamper,low,505,654.7,True,False,0.2,command_response,command_response xd_current,False
+tamper,low,506,566.9,False,True,False,charge_balance,charge_balance command_response xd_current,False
+tamper,low,507,418.1,True,False,0.1,command_response,command_response xd_current,False
+tamper,medium,500,526.3,True,False,0.2,command_response,command_response xd_current,False
+tamper,medium,501,417.2,True,False,0.2,command_response,command_response xd_current,3.0
+tamper,medium,502,604.9,True,False,0.2,command_response,command_response xd_current,False
+tamper,medium,503,484.2,True,False,0.1,command_response,command_response xd_current,False
+tamper,medium,504,580.7,True,False,0.1,command_response,command_response xd_current,False
+tamper,medium,505,654.7,True,False,0.2,command_response,command_response xd_current,False
+tamper,medium,506,566.9,False,True,False,charge_balance,charge_balance command_response xd_current,False
+tamper,medium,507,418.1,True,False,0.1,command_response,command_response xd_current charge_balance,False
+tamper,high,500,526.3,True,False,0.2,command_response,command_response xd_current noise,False
+tamper,high,501,417.2,True,False,0.2,command_response,command_response xd_current,0.7
+tamper,high,502,604.9,True,False,0.2,command_response,command_response xd_current noise,3.2
+tamper,high,503,484.2,True,False,0.1,command_response,command_response xd_current noise,False
+tamper,high,504,580.7,True,False,0.1,command_response,command_response xd_current noise,False
+tamper,high,505,654.7,True,False,0.2,command_response,command_response xd_current,False
+tamper,high,506,566.9,False,True,False,charge_balance,charge_balance command_response xd_current noise,False
+tamper,high,507,418.1,True,False,0.1,command_response,command_response xd_current noise,False
+mitm_request,low,600,482.5,True,False,0.2,command_response,command_response,False
+mitm_request,low,601,630.0,True,False,0.2,command_response,command_response,False
+mitm_request,low,602,454.2,True,False,0.2,command_response,command_response,False
+mitm_request,low,603,508.5,True,False,0.3,command_response,command_response,False
+mitm_request,low,604,418.3,True,False,0.3,command_response,command_response,False
+mitm_request,low,605,644.1,True,False,0.2,command_response,command_response,False
+mitm_request,low,606,607.1,True,False,0.3,command_response,command_response,False
+mitm_request,low,607,632.7,True,False,0.3,command_response,command_response,False
+mitm_request,medium,600,482.5,True,False,0.2,command_response,command_response,False
+mitm_request,medium,601,630.0,True,False,0.2,command_response,command_response,2.7
+mitm_request,medium,602,454.2,True,False,0.2,command_response,command_response,False
+mitm_request,medium,603,508.5,True,False,0.2,command_response,command_response,False
+mitm_request,medium,604,418.3,True,False,0.2,command_response,command_response,False
+mitm_request,medium,605,644.1,True,False,0.2,command_response,command_response,False
+mitm_request,medium,606,607.1,True,False,0.2,command_response,command_response,False
+mitm_request,medium,607,632.7,True,False,0.3,command_response,command_response,False
+mitm_request,high,600,482.5,True,False,0.2,command_response,command_response,False
+mitm_request,high,601,630.0,True,False,0.2,command_response,command_response,0.8
+mitm_request,high,602,454.2,True,False,0.2,command_response,command_response noise,False
+mitm_request,high,603,508.5,True,False,0.2,command_response,command_response,False
+mitm_request,high,604,418.3,True,False,0.2,command_response,command_response,False
+mitm_request,high,605,644.1,True,False,0.2,command_response,command_response,False
+mitm_request,high,606,607.1,True,False,0.2,command_response,command_response,False
+mitm_request,high,607,632.7,True,False,0.3,command_response,command_response noise,False
+replay,low,700,427.5,True,False,0.1,cell_model,cell_model charge_balance xd_voltage,False
+replay,low,701,493.1,True,False,0.1,cell_model,cell_model command_response xd_current xd_voltage,418.9
+replay,low,702,487.9,False,False,False,,,False
+replay,low,703,665.2,True,False,0.1,cell_model,cell_model xd_voltage,False
+replay,low,704,434.4,True,False,0.2,cell_model,cell_model xd_voltage,False
+replay,low,705,543.8,True,False,0.1,cell_model,cell_model xd_voltage,False
+replay,low,706,637.9,False,False,False,,,False
+replay,low,707,682.2,True,False,0.2,cell_model,cell_model xd_voltage command_response xd_current,False
+replay,medium,700,427.5,True,False,0.1,cell_model,cell_model thermal xd_voltage charge_balance,False
+replay,medium,701,493.1,True,False,0.1,cell_model,cell_model command_response xd_current charge_balance xd_voltage,455.4
+replay,medium,702,487.9,True,False,0.1,cell_model,cell_model charge_balance xd_voltage,False
+replay,medium,703,665.2,True,False,0.1,cell_model,cell_model xd_voltage charge_balance,False
+replay,medium,704,434.4,True,False,0.2,cell_model,cell_model thermal xd_voltage charge_balance,False
+replay,medium,705,543.8,True,False,0.1,cell_model,cell_model noise xd_voltage charge_balance,False
+replay,medium,706,637.9,True,False,0.2,cell_model,cell_model xd_voltage,False
+replay,medium,707,682.2,True,False,0.2,cell_model,cell_model xd_voltage charge_balance,False
+replay,high,700,427.5,True,False,0.1,cell_model,cell_model xd_voltage thermal noise charge_balance,False
+replay,high,701,493.1,True,False,0.1,cell_model,cell_model command_response xd_current charge_balance xd_voltage,579.7
+replay,high,702,487.9,True,False,0.1,cell_model,cell_model thermal xd_voltage charge_balance,False
+replay,high,703,665.2,True,False,0.1,cell_model,cell_model xd_voltage noise thermal charge_balance,False
+replay,high,704,434.4,True,False,0.2,cell_model,cell_model xd_voltage thermal noise charge_balance,False
+replay,high,705,543.8,True,False,0.1,cell_model,cell_model xd_voltage thermal noise charge_balance,False
+replay,high,706,637.9,True,False,0.2,cell_model,cell_model thermal xd_voltage charge_balance,False
+replay,high,707,682.2,True,False,0.2,cell_model,cell_model xd_voltage noise thermal charge_balance,False
+timestamp,low,800,652.5,True,False,0.2,timestamp,timestamp,False
+timestamp,low,801,569.8,True,False,0.2,timestamp,timestamp,False
+timestamp,low,802,599.2,True,False,0.2,timestamp,timestamp,False
+timestamp,low,803,652.4,True,False,0.2,timestamp,timestamp,False
+timestamp,low,804,528.6,True,False,0.2,timestamp,timestamp,False
+timestamp,low,805,612.9,True,False,0.2,timestamp,timestamp,False
+timestamp,low,806,474.5,True,False,0.2,timestamp,timestamp,False
+timestamp,low,807,585.0,True,False,0.2,timestamp,timestamp,False
+timestamp,medium,800,652.5,True,False,0.2,timestamp,timestamp,False
+timestamp,medium,801,569.8,True,False,0.1,timestamp,timestamp,False
+timestamp,medium,802,599.2,True,False,0.2,timestamp,timestamp,False
+timestamp,medium,803,652.4,True,False,0.1,timestamp,timestamp,False
+timestamp,medium,804,528.6,True,False,0.2,timestamp,timestamp,False
+timestamp,medium,805,612.9,True,False,0.2,timestamp,timestamp,False
+timestamp,medium,806,474.5,True,False,0.2,timestamp,timestamp,False
+timestamp,medium,807,585.0,True,False,0.2,timestamp,timestamp,False
+timestamp,high,800,652.5,True,False,0.2,timestamp,timestamp,False
+timestamp,high,801,569.8,True,False,0.1,timestamp,timestamp,False
+timestamp,high,802,599.2,True,False,0.2,timestamp,timestamp,False
+timestamp,high,803,652.4,True,False,0.1,timestamp,timestamp,False
+timestamp,high,804,528.6,True,False,0.1,timestamp,timestamp,False
+timestamp,high,805,612.9,True,False,0.2,timestamp,timestamp,False
+timestamp,high,806,474.5,True,False,0.2,timestamp,timestamp,False
+timestamp,high,807,585.0,True,False,0.2,timestamp,timestamp,False
+jamming,low,900,535.7,True,False,1.1,link_timeout,link_timeout xd_voltage charge_balance,False
+jamming,low,901,590.2,True,False,1.0,link_timeout,link_timeout xd_voltage charge_balance,False
+jamming,low,902,429.1,True,False,1.0,link_timeout,link_timeout charge_balance xd_voltage,False
+jamming,low,903,500.7,True,False,1.0,link_timeout,link_timeout xd_voltage charge_balance,False
+jamming,low,904,421.1,True,False,1.0,link_timeout,link_timeout charge_balance xd_voltage,False
+jamming,low,905,653.9,True,False,1.0,link_timeout,link_timeout command_response xd_current charge_balance xd_voltage,False
+jamming,low,906,609.7,True,False,1.1,link_timeout,link_timeout command_response xd_current charge_balance xd_voltage,False
+jamming,low,907,646.2,True,False,1.0,link_timeout,link_timeout xd_voltage charge_balance,False
+jamming,medium,900,535.7,True,False,1.1,link_timeout,link_timeout xd_voltage charge_balance,False
+jamming,medium,901,590.2,True,False,1.0,link_timeout,link_timeout xd_voltage charge_balance,False
+jamming,medium,902,429.1,True,False,1.0,link_timeout,link_timeout charge_balance xd_voltage,False
+jamming,medium,903,500.7,True,False,1.0,link_timeout,link_timeout xd_voltage charge_balance,False
+jamming,medium,904,421.1,True,False,1.0,link_timeout,link_timeout charge_balance xd_voltage,False
+jamming,medium,905,653.9,True,False,1.0,link_timeout,link_timeout command_response xd_current charge_balance xd_voltage,False
+jamming,medium,906,609.7,True,False,1.1,link_timeout,link_timeout command_response xd_current charge_balance xd_voltage,False
+jamming,medium,907,646.2,True,False,1.0,link_timeout,link_timeout xd_voltage charge_balance,False
+jamming,high,900,535.7,True,False,1.1,link_timeout,link_timeout xd_voltage charge_balance,False
+jamming,high,901,590.2,True,False,1.0,link_timeout,link_timeout xd_voltage charge_balance,False
+jamming,high,902,429.1,True,False,1.0,link_timeout,link_timeout charge_balance xd_voltage,False
+jamming,high,903,500.7,True,False,1.0,link_timeout,link_timeout xd_voltage charge_balance,False
+jamming,high,904,421.1,True,False,1.0,link_timeout,link_timeout charge_balance xd_voltage,False
+jamming,high,905,653.9,True,False,1.0,link_timeout,link_timeout command_response xd_current charge_balance xd_voltage,False
+jamming,high,906,609.7,True,False,1.1,link_timeout,link_timeout command_response xd_current charge_balance xd_voltage,False
+jamming,high,907,646.2,True,False,1.0,link_timeout,link_timeout xd_voltage charge_balance,False
+stealth,low,1000,639.1,True,False,769.4,xd_voltage,xd_voltage,False
+stealth,low,1001,526.3,True,False,825.8,xd_voltage,xd_voltage,False
+stealth,low,1002,402.8,True,False,810.4,xd_voltage,xd_voltage,False
+stealth,low,1003,656.8,True,False,934.4,xd_voltage,xd_voltage,False
+stealth,low,1004,641.2,True,False,1424.2,xd_voltage,xd_voltage,False
+stealth,low,1005,585.6,True,False,919.0,xd_voltage,xd_voltage,False
+stealth,low,1006,679.5,True,False,868.4,xd_voltage,xd_voltage,False
+stealth,low,1007,692.4,True,False,902.3,xd_voltage,xd_voltage,False
+stealth,medium,1000,639.1,True,False,769.4,xd_voltage,xd_voltage,False
+stealth,medium,1001,526.3,True,False,825.8,xd_voltage,xd_voltage,False
+stealth,medium,1002,402.8,True,False,810.4,xd_voltage,xd_voltage,False
+stealth,medium,1003,656.8,True,False,934.4,xd_voltage,xd_voltage,False
+stealth,medium,1004,641.2,True,False,1348.2,xd_voltage,xd_voltage,False
+stealth,medium,1005,585.6,True,False,919.0,xd_voltage,xd_voltage,False
+stealth,medium,1006,679.5,True,False,868.4,xd_voltage,xd_voltage,False
+stealth,medium,1007,692.4,True,False,902.3,xd_voltage,xd_voltage,False
+stealth,high,1000,639.1,True,False,769.4,xd_voltage,xd_voltage,False
+stealth,high,1001,526.3,True,False,825.8,xd_voltage,xd_voltage,False
+stealth,high,1002,402.8,True,False,810.4,xd_voltage,xd_voltage,False
+stealth,high,1003,656.8,True,False,934.4,xd_voltage,xd_voltage,False
+stealth,high,1004,641.2,True,False,1348.2,xd_voltage,xd_voltage,False
+stealth,high,1005,585.6,True,False,919.0,xd_voltage,xd_voltage,False
+stealth,high,1006,679.5,True,False,868.4,xd_voltage,xd_voltage,False
+stealth,high,1007,692.4,True,False,902.3,xd_voltage,xd_voltage,False
+none,-,2000,,False,False,False,,,False
+none,-,2001,,False,False,False,,,False
+none,-,2002,,False,False,False,,,False
+none,-,2003,,False,False,False,,,False
+none,-,2004,,False,False,False,,,False
+none,-,2005,,False,False,False,,,False
+none,-,2006,,False,False,False,,,False
+none,-,2007,,False,False,False,,,False
+none,-,2008,,False,False,False,,,False
+none,-,2009,,False,False,False,,,False
+none,-,2010,,False,False,False,,,False
+none,-,2011,,False,False,False,,,False
+none,-,2012,,False,False,False,,,False
+none,-,2013,,False,False,False,,,False
+none,-,2014,,False,False,False,,,False
+none,-,2015,,False,False,False,,,False
+none,-,2016,,False,False,False,,,False
+none,-,2017,,False,False,False,,,False
+none,-,2018,,False,False,False,,,False
+none,-,2019,,False,False,False,,,False
+none,-,2020,,False,False,False,,,False
+none,-,2021,,False,False,False,,,False
+none,-,2022,,False,False,False,,,False
+none,-,2023,,False,False,False,,,False
+none,-,2024,,False,False,False,,,False
+none,-,2025,,False,False,False,,,False
+none,-,2026,,False,False,False,,,False
+none,-,2027,,False,False,False,,,False
+none,-,2028,,False,False,False,,,False
+none,-,2029,,False,False,False,,,False
+none,-,2030,,False,False,False,,,False
+none,-,2031,,False,False,False,,,False
+none,-,2032,,False,False,False,,,False
+none,-,2033,,False,False,False,,,False
+none,-,2034,,False,False,False,,,False
+none,-,2035,,False,False,False,,,False
+none,-,2036,,False,False,False,,,False
+none,-,2037,,False,False,False,,,False
+none,-,2038,,False,False,False,,,False
+none,-,2039,,False,False,False,,,False
